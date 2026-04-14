@@ -1,0 +1,11 @@
+[project]
+name = "video2pdf"
+version = "0.1.0"
+description = "Convert MP4 slide presentation recordings to PDF"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python-headless>=4.8",
+    "scikit-image>=0.21",
+    "Pillow>=10.0",
+    "img2pdf>=0.5",
+]
